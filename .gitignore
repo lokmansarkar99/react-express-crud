@@ -1,6 +1,4 @@
 # Ignore .env files
-.env
-.env.local
 .env.*.local
 
 # Ignore node_modules folder
@@ -19,3 +17,7 @@ yarn-error.log*
 
 # Ignore any other specific files or directories
 .DS_Store
+temp_auto_push.bat
+temp_interactive_push.bat
+branch_structure.json
+config.bat
